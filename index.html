@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Attique Alvi | Portfolio</title>
+  <meta name="description" content="Modern personal introduction website for Muhammad Attique Alvi, built with HTML, CSS, and JavaScript." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loader-ring"></div>
+    <p>Initializing portfolio experience...</p>
+  </div>
+
+  <div class="particles" id="particles"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀️</button>
+  <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation">☰</button>
+
+  <header class="navbar">
+    <a href="#home" class="brand">Attique<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#academic">Academic</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow">Portfolio • Computer Science Undergraduate</p>
+        <h1>Hi, I’m <span id="typing"></span></h1>
+        <p class="hero-copy">
+          I am a passionate Computer Science student who enjoys building practical software, designing immersive games, and solving real-world problems with modern technologies.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary ripple" href="#projects">View Projects</a>
+          <a class="btn secondary ripple" href="#contact">Contact Me</a>
+        </div>
+        <div class="hero-meta">
+          <span class="chip">BSCS • 2nd Year</span>
+          <span class="chip">Game Developer</span>
+          <span class="chip">Full Stack Developer</span>
+          <span class="chip">Cloud Enthusiast</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="profile-card glass">
+          <div class="profile-avatar">AA</div>
+          <div class="profile-info">
+            <h3>Muhammad Attique Alvi</h3>
+            <p>Game Developer • Software Engineer</p>
+          </div>
+        </div>
+        <div class="floating-tag tag-1">Unity</div>
+        <div class="floating-tag tag-2">Cloud</div>
+        <div class="floating-tag tag-3">AI/ML</div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">About Me</p>
+        <h2>Building software with creativity and purpose.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="glass card about-card">
+          <p>
+            I am a passionate Computer Science student who enjoys learning modern technologies and building practical software projects. I enjoy solving real-world problems using programming and constantly exploring new tools to improve my skills.
+          </p>
+          <p>
+            I am especially interested in creating games that blend programming, simulation, artificial intelligence, and cloud computing. My objective is to continuously improve and become a highly skilled software engineer and game developer.
+          </p>
+        </div>
+        <div class="glass card info-card">
+          <h3>Quick Snapshot</h3>
+          <ul>
+            <li><strong>Full Name:</strong> Muhammad Attique Alvi</li>
+            <li><strong>Preferred Name:</strong> Attique</li>
+            <li><strong>Nationality:</strong> Pakistani</li>
+            <li><strong>Education:</strong> BS Computer Science</li>
+            <li><strong>Status:</strong> Third Year Undergraduate</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="academic">
+      <div class="section-heading">
+        <p class="eyebrow">Academic Journey</p>
+        <h2>Strong foundation in programming, systems, and software design.</h2>
+      </div>
+      <div class="academic-grid">
+        <div class="glass card">
+          <h3>Degree & Current Study</h3>
+          <p><strong>BS Computer Science</strong></p>
+          <p>Third Year Undergraduate</p>
+          <p>Computer Science student focused on software engineering, game development, and cloud-based systems.</p>
+        </div>
+        <div class="glass card">
+          <h3>Courses Completed</h3>
+          <div class="tag-list">
+            <span>Programming Fundamentals</span>
+            <span>Object Oriented Programming</span>
+            <span>Data Structures</span>
+            <span>Database Systems</span>
+            <span>Digital Logic Design</span>
+            <span>Assembly Language</span>
+            <span>Web Development</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">Tech Stack</p>
+        <h2>Tools, languages, and platforms I continue to master.</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="glass card">
+          <h3>Languages</h3>
+          <div class="skill-bar"><label>HTML</label><div class="bar"><span data-width="92"></span></div></div>
+          <div class="skill-bar"><label>CSS</label><div class="bar"><span data-width="90"></span></div></div>
+          <div class="skill-bar"><label>JavaScript</label><div class="bar"><span data-width="88"></span></div></div>
+          <div class="skill-bar"><label>C++</label><div class="bar"><span data-width="85"></span></div></div>
+          <div class="skill-bar"><label>C#</label><div class="bar"><span data-width="82"></span></div></div>
+          <div class="skill-bar"><label>SQL</label><div class="bar"><span data-width="80"></span></div></div>
+          <div class="skill-bar"><label>Assembly Language</label><div class="bar"><span data-width="70"></span></div></div>
+          <div class="skill-bar"><label>XAML</label><div class="bar"><span data-width="72"></span></div></div>
+        </div>
+        <div class="glass card">
+          <h3>Frameworks & Interests</h3>
+          <div class="tag-list big-tags">
+            <span>MERN Stack</span>
+            <span>Node.js</span>
+            <span>React</span>
+            <span>Express.js</span>
+            <span>MongoDB</span>
+            <span>Unity Engine</span>
+            <span>ASP.NET</span>
+            <span>Microsoft SQL Server</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Visual Studio</span>
+            <span>Visual Studio Code</span>
+            <span>Blender</span>
+            <span>Cloud Computing</span>
+            <span>Artificial Intelligence</span>
+            <span>Machine Learning</span>
+            <span>Game Development</span>
+            <span>Software Engineering</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="experience">
+      <div class="section-heading">
+        <p class="eyebrow">Programming Experience</p>
+        <h2>Hands-on experience across desktop, web, databases, and game development.</h2>
+      </div>
+      <div class="experience-grid">
+        <div class="glass card experience-card">Console Applications</div>
+        <div class="glass card experience-card">GUI Applications</div>
+        <div class="glass card experience-card">Object-Oriented Programming</div>
+        <div class="glass card experience-card">File Handling</div>
+        <div class="glass card experience-card">Regex</div>
+        <div class="glass card experience-card">SQL Databases</div>
+        <div class="glass card experience-card">REST APIs</div>
+        <div class="glass card experience-card">Frontend Development</div>
+        <div class="glass card experience-card">Backend Development</div>
+        <div class="glass card experience-card">Unity Development</div>
+        <div class="glass card experience-card">3D Game Development</div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">Featured Projects</p>
+        <h2>Selected projects that reflect my growth and curiosity.</h2>
+      </div>
+      <div class="project-grid">
+        <article class="glass card project-card">
+          <h3>Library Management System</h3>
+          <p>A complete C++ Object-Oriented Library Management System with authentication, password validation, regex search, borrowing and returning books, transaction logging, file handling, and role-based login.</p>
+          <div class="tag-list"><span>C++</span><span>OOP</span><span>File Handling</span><span>Regex</span></div>
+        </article>
+        <article class="glass card project-card">
+          <h3>Hospital Management System</h3>
+          <p>GUI application developed in C# and SQL Server with patient management, doctor management, appointments, and database integration.</p>
+          <div class="tag-list"><span>C#</span><span>SQL Server</span><span>GUI</span></div>
+        </article>
+        <article class="glass card project-card">
+          <h3>MERN Stack Web Application</h3>
+          <p>A full-stack project built with MongoDB, Express.js, React, and Node.js, showcasing modern web application architecture.</p>
+          <div class="tag-list"><span>MERN</span><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+        </article>
+        <article class="glass card project-card">
+          <h3>Assembly Language Project</h3>
+          <p>Semester project focused on understanding low-level programming concepts and system-level logic.</p>
+          <div class="tag-list"><span>Assembly</span><span>Systems</span></div>
+        </article>
+        <article class="glass card project-card">
+          <h3>Unity Projects</h3>
+          <p>Multiple Unity projects demonstrating scripting, mechanics, and basic 3D game development techniques.</p>
+          <div class="tag-list"><span>Unity</span><span>Game Dev</span><span>3D</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Current Learning</p>
+        <h2>Always moving forward with the next breakthrough.</h2>
+      </div>
+      <div class="learning-grid">
+        <div class="glass card learning-card">Cloud Computing</div>
+        <div class="glass card learning-card">Advanced Web Development</div>
+        <div class="glass card learning-card">Full Stack Development</div>
+        <div class="glass card learning-card">Unity Game Development</div>
+        <div class="glass card learning-card">Artificial Intelligence</div>
+        <div class="glass card learning-card">Machine Learning</div>
+        <div class="glass card learning-card">Game Programming</div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Internship Experience</p>
+        <h2>Building real-world experience through practical opportunities.</h2>
+      </div>
+      <div class="internship-grid">
+        <div class="glass card internship-card">
+          <h3>DHA Multan Internship</h3>
+          <p>Strengthening industry awareness and working with professional development practices.</p>
+        </div>
+        <div class="glass card internship-card">
+          <h3>Internee.pk Virtual Internship</h3>
+          <p>Helping improve practical development skills, collaboration, and web development knowledge through guided learning.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="timeline">
+      <div class="section-heading">
+        <p class="eyebrow">Timeline</p>
+        <h2>Milestones that shaped my journey.</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item"><span>Started BSCS</span></div>
+        <div class="timeline-item"><span>Learned C++</span></div>
+        <div class="timeline-item"><span>Learned OOP</span></div>
+        <div class="timeline-item"><span>Built Library Management System</span></div>
+        <div class="timeline-item"><span>Started MERN Stack</span></div>
+        <div class="timeline-item"><span>Learned Unity</span></div>
+        <div class="timeline-item"><span>Started Cloud Computing</span></div>
+        <div class="timeline-item"><span>Joined DHA Internship</span></div>
+        <div class="timeline-item"><span>Joined Internee.pk Internship</span></div>
+        <div class="timeline-item"><span>Working toward AI-integrated Game Development</span></div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Statistics</p>
+        <h2>Progress that speaks for itself.</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="glass card stat-card"><h3 class="counter" data-target="12">0</h3><p>Programming Languages Learned</p></div>
+        <div class="glass card stat-card"><h3 class="counter" data-target="8">0</h3><p>Projects Built</p></div>
+        <div class="glass card stat-card"><h3 class="counter" data-target="15">0</h3><p>Technologies Explored</p></div>
+        <div class="glass card stat-card"><h3 class="counter" data-target="2">0</h3><p>Internships</p></div>
+        <div class="glass card stat-card"><h3 class="counter" data-target="3">0</h3><p>Years of Learning</p></div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Certificates</p>
+        <h2>Milestones and achievements along the way.</h2>
+      </div>
+      <div class="cert-grid">
+        <div class="glass card cert-card">Web Development Fundamentals</div>
+        <div class="glass card cert-card">C++ Programming Essentials</div>
+        <div class="glass card cert-card">Unity Basics & Game Mechanics</div>
+        <div class="glass card cert-card">Cloud Computing Foundations</div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Interests & Hobbies</p>
+        <h2>Curiosity fuels both my work and my creativity.</h2>
+      </div>
+      <div class="hobbies-grid">
+        <div class="glass card hobby-card">Game Development</div>
+        <div class="glass card hobby-card">Software Engineering</div>
+        <div class="glass card hobby-card">Artificial Intelligence</div>
+        <div class="glass card hobby-card">Cloud Computing</div>
+        <div class="glass card hobby-card">Machine Learning</div>
+        <div class="glass card hobby-card">Web Development</div>
+        <div class="glass card hobby-card">Backend Development</div>
+        <div class="glass card hobby-card">Frontend Development</div>
+        <div class="glass card hobby-card">Unity</div>
+        <div class="glass card hobby-card">Simulation Systems</div>
+        <div class="glass card hobby-card">Programming Languages</div>
+        <div class="glass card hobby-card">Problem Solving</div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Future Goals</p>
+        <h2>Working toward a meaningful future in software and games.</h2>
+      </div>
+      <div class="glass card goals-card">
+        <p>I aim to become a professional Unity developer and expert full-stack developer, master cloud computing, learn artificial intelligence and machine learning, develop large-scale systems, create innovative simulation games, publish games on Steam, build high-quality asset packs with Blender, contribute to open-source projects, work at an international software or game development company, and eventually establish my own game development company.</p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Dream Final Year Project</p>
+        <h2>Cloud-Based AI Programming Strategy Game</h2>
+      </div>
+      <div class="glass card project-card">
+        <p>This project is a unique programming-based strategy game where nearly every entity is controlled using an in-game programming language. Workers, soldiers, automated systems, logistics, defense systems, resource collection, and factories are all programmable. The game integrates cloud computing, artificial intelligence, machine learning, simulation systems, programming concepts, distributed computing, and automation to create an educational yet highly entertaining experience.</p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Thank You</p>
+        <h2>Gratitude to Internee.pk</h2>
+      </div>
+      <div class="glass card thanks-card">
+        <p>Thank you to Internee.pk for providing practical learning opportunities and a supportive environment for growth. I am excited about collaborating with fellow interns, improving my web development skills, and continuing to build meaningful projects.</p>
+      </div>
+    </section>
+
+    <section class="section reveal" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s connect and build something extraordinary.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="glass card contact-card">
+          <h3>Reach Out</h3>
+          <ul>
+            <li><strong>Email:</strong> ateeqalvi9@example.com</li>
+            <li><strong>GitHub:</strong> github.com/ateeqalvi9</li>
+            <li><strong>Portfolio:</strong> attique.dev</li>
+          </ul>
+        </div>
+        <div class="glass card contact-card">
+          <h3>Stay Connected</h3>
+          <div class="hero-actions contact-actions">
+            <a class="btn primary ripple" href="https://github.com/ateeqalvi9">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed and Developed by Muhammad Attique Alvi</p>
+    <p>Built with HTML, CSS and JavaScript</p>
+    <p>© 2026 All Rights Reserved</p>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
